@@ -43,4 +43,8 @@ To use this feature, the image must be in the same directory as the Markdown fil
 
 ![Geração de Mídias e Urbas Eletrônicas - Eleições 2026 | September 12th, 2026](img/08.png)
 
+![Excel na Prática | September 7th, 2026](img/09.png)
+
+![Resiliência | September 14th, 2026](img/10.png)
+
 <!-- > Photo by [mymind](https://unsplash.com/@mymind) and [Luke Chesser](https://unsplash.com/@lukechesser) on [Unsplash](https://unsplash.com/) -->
